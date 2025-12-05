@@ -37,6 +37,16 @@ public class ej2 {
 		                    area = Math.PI * Math.pow(radio, 2);
 		                    System.out.println("Área del círculo = " + area);
 		                    break;
+		                    
+		                case 3:
+		                    // Área del cono: π r (r + generatriz)
+		                    System.out.print("Ingrese el radio: ");
+		                    radio = sc.nextDouble();
+		                    System.out.print("Ingrese la generatriz: ");
+		                    generatriz = sc.nextDouble();
+		                    area = Math.PI * radio * (radio + generatriz);
+		                    System.out.println("Área del cono = " + area);
+		                    break;
 		            }
 
 		            System.out.println();
