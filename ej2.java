@@ -15,7 +15,8 @@ public class ej2 {
 		            System.out.println("2. Área del círculo");
 		            System.out.println("3. Área del cono");
 		            System.out.println("4. Área del cilindro");
-		            System.out.println("5. Salir");
+		            System.out.println("5. Volumen esfera");
+		            System.out.println("6. Salir");
 		            System.out.print("Seleccione una opción: ");
 		            opcion = sc.nextInt();
 
@@ -57,8 +58,16 @@ public class ej2 {
 		                    area = 2 * Math.PI * radio * (radio + altura);
 		                    System.out.println("Área del cilindro = " + area);
 		                    break;
-		                 
+		                    
 		                case 5:
+		                    System.out.print("Ingrese el radio de la esfera: ");
+		                    radio = sc.nextDouble();
+		                    double volumen = (4.0 / 3.0) * Math.PI * Math.pow(radio, 3);
+		                    System.out.println("Volumen de la esfera = " + volumen);
+		                    break;
+
+		                 
+		                case 6:
 		                    System.out.println("Saliendo del programa...");
 		                    break;
 
