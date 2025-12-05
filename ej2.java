@@ -1,0 +1,43 @@
+package examen;
+import java.util.Scanner;
+public class ej2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		        Scanner sc = new Scanner(System.in);
+		        int opcion;
+		        double base, altura, radio, area, generatriz;
+
+		        do {
+		            System.out.println("===== MENU DE OPCIONES =====");
+		            System.out.println("1. Área del triángulo");
+		            System.out.println("2. Área del círculo");
+		            System.out.println("3. Área del cono");
+		            System.out.println("4. Área del cilindro");
+		            System.out.println("5. Salir");
+		            System.out.print("Seleccione una opción: ");
+		            opcion = sc.nextInt();
+
+		            switch (opcion) {
+		                case 1:
+		                    // Área del triángulo
+		                    System.out.print("Ingrese la base: ");
+		                    base = sc.nextDouble();
+		                    System.out.print("Ingrese la altura: ");
+		                    altura = sc.nextDouble();
+		                    area = (base * altura) / 2;
+		                    System.out.println("Área del triángulo = " + area);
+		                    break;
+
+		                
+		            }
+
+		            System.out.println();
+
+		        } while (opcion != 5);
+
+		        sc.close();
+		    }
+		}
+
