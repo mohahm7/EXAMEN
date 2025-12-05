@@ -57,6 +57,12 @@ public class ej2 {
 		                    area = 2 * Math.PI * radio * (radio + altura);
 		                    System.out.println("Área del cilindro = " + area);
 		                    break;
+		                 
+		                case 5:
+		                    System.out.println("Saliendo del programa...");
+		                    break;
+
+		                default:
 		            }
 
 		            System.out.println();
