@@ -47,6 +47,16 @@ public class ej2 {
 		                    area = Math.PI * radio * (radio + generatriz);
 		                    System.out.println("Área del cono = " + area);
 		                    break;
+		                    
+		                case 4:
+		                    // Área del cilindro: 2πr (r + h)
+		                    System.out.print("Ingrese el radio: ");
+		                    radio = sc.nextDouble();
+		                    System.out.print("Ingrese la altura: ");
+		                    altura = sc.nextDouble();
+		                    area = 2 * Math.PI * radio * (radio + altura);
+		                    System.out.println("Área del cilindro = " + area);
+		                    break;
 		            }
 
 		            System.out.println();
