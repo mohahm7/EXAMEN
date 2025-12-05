@@ -30,7 +30,13 @@ public class ej2 {
 		                    System.out.println("Área del triángulo = " + area);
 		                    break;
 
-		                
+		                case 2:
+		                    // Área del círculo
+		                    System.out.print("Ingrese el radio: ");
+		                    radio = sc.nextDouble();
+		                    area = Math.PI * Math.pow(radio, 2);
+		                    System.out.println("Área del círculo = " + area);
+		                    break;
 		            }
 
 		            System.out.println();
